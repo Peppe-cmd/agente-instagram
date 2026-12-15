@@ -1,0 +1,9 @@
+agente instagram/
+│
+├── venv313/
+│
+├── main.py
+├── automazione.py
+├── modello.py
+├── instagram.py
+└── requirements.txt

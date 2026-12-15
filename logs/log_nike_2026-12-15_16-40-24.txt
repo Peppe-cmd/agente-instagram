@@ -1,0 +1,42 @@
+==================================================
+       REPORT ESTRAZIONE INSTAGRAM
+==================================================
+
+Profilo analizzato: @nike
+Data estrazione: 2026-12-15 16:40:24.435101
+Titolo: Nike (@nike) • Instagram photos and videos
+
+--------------------------------------------------
+DATI PUBBLICI DEL PROFILO
+--------------------------------------------------
+titolo: Nike (@nike) • Instagram photos and videos
+descrizione: 290M Followers, 273 Following, 1,682 Posts - See Instagram photos and videos from Nike (@nike)
+descrizione_standard: 290M Followers, 273 Following, 1,682 Posts - Nike (@nike) on Instagram: "Just Do It."
+
+--------------------------------------------------
+ANALISI DEI POST
+--------------------------------------------------
+
+POST 1
+URL: https://www.instagram.com/nike/p/Dgyx8orP5eP/
+Like: 33K
+Commenti: 369
+
+POST 2
+URL: https://www.instagram.com/nike/p/DgB1IxoOO14/
+Like: 59K
+Commenti: 740
+
+POST 3
+URL: https://www.instagram.com/nike/reel/Df8Tj7uNwUe/
+Like: 545K
+Commenti: 2,554
+
+POST 4
+URL: https://www.instagram.com/nike/p/Df7rLfhmWLN/
+Like: 286K
+Commenti: 1,580
+
+==================================================
+FINE REPORT
+==================================================
